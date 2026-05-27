@@ -1,6 +1,3 @@
-Here is a complete, production-ready `README.md` for your GitHub repository. It matches the code, structure, and professional tone of your Medium post.
-
----
 
 ```markdown
 # Llama Prompt Guard 2: Local RAG Security Guide
@@ -204,7 +201,5 @@ For production environments, follow these security baseline rules when processin
 ## 📄 License
 
 This repository relies on Meta's Llama Prompt Guard 2, which is governed by the **Llama 4 Community License**.
-
-```
 
 ```
